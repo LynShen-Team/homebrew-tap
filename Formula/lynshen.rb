@@ -3,24 +3,24 @@
 class Lynshen < Formula
   desc "Coding agent for the terminal"
   homepage "https://github.com/LynShen-Team/Aogiri-CLI"
-  version "0.8.16"
+  version "0.8.17"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://software.lynshen.org/cli/0.8.16/lynshen-aarch64-apple-darwin"
-      sha256 "911f4778588b5afad94efa23d8ac9c5a396135ecdd4920ae34746a73b20c4615"
+      url "https://software.lynshen.org/cli/0.8.17/lynshen-aarch64-apple-darwin"
+      sha256 "9a169ca7bfed11ace5bf1d6747cd3ed6783328f111d85ebbb3ddb3a4fa1cd5d3"
     end
     on_intel do
-      url "https://software.lynshen.org/cli/0.8.16/lynshen-x86_64-apple-darwin"
-      sha256 "a99c0f5e638720237572ff9d1c81a56923fdf3bb7320b046f64ce6264686b5bd"
+      url "https://software.lynshen.org/cli/0.8.17/lynshen-x86_64-apple-darwin"
+      sha256 "6fcfdeab2fe7387ee3ad31b9d3e14eb57c4472c2d63160b04e43609d77bdc225"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://software.lynshen.org/cli/0.8.16/lynshen-x86_64-unknown-linux-gnu"
-      sha256 "9ca18f0d751d44cd26983ca7601f23623d0d66db92fa31ac4077f68e475c55fa"
+      url "https://software.lynshen.org/cli/0.8.17/lynshen-x86_64-unknown-linux-gnu"
+      sha256 "39c3997644662b762c42aba87ae16db0ac41b0fab7e0285062327af99d57e3d2"
     end
   end
 
